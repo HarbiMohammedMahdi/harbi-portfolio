@@ -1,0 +1,51 @@
+# Dependencies and generated build output
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+.pnpm-store/
+.npm/
+.turbo/
+.vercel/
+.firebase/
+
+# Local environment files and credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*service-account*.json
+*credentials*.json
+
+# Private database material and exports (review before changing these rules)
+/supabase/
+/database/
+/backups/
+/dumps/
+*.sql
+*.sql.gz
+*.dump
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+
+# Test reports and diagnostics
+playwright-report/
+test-results/
+npm-debug.log*
+pnpm-debug.log*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
